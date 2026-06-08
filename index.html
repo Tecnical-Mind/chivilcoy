@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Chivilcoy — Ciudad del progreso en el corazón de la Provincia de Buenos Aires, Argentina." />
+  <title>Chivilcoy — Ciudad del Progreso</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-icon">🏛️</span>
+        <div class="brand-text">
+          <span class="brand-name">Chivilcoy</span>
+          <span class="brand-sub">Buenos Aires · Argentina</span>
+        </div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#sobre">La Ciudad</a>
+        <a href="#highlights">Destacados</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#noticias">Noticias</a>
+        <a href="#contacto">Contacto</a>
+        <a href="https://chivilcoy.gov.ar" target="_blank" class="btn-nav">Municipalidad</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+    </div>
+    <div class="container hero-content">
+      <p class="hero-eyebrow">Provincia de Buenos Aires · Argentina</p>
+      <h1 class="hero-title">Chivilcoy</h1>
+      <p class="hero-subtitle">Ciudad del Progreso</p>
+      <p class="hero-desc">
+        Una comunidad vibrante en el corazón de la Pampa bonaerense, reconocida por su educación de excelencia, su cultura, su espíritu emprendedor y la calidad de vida de sus vecinos.
+      </p>
+      <div class="hero-actions">
+        <a href="#sobre" class="btn btn-primary">Conocer la ciudad</a>
+        <a href="#servicios" class="btn btn-outline">Trámites y servicios</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number" data-target="80000">0</span>
+          <span class="stat-label">Habitantes</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="1854">0</span>
+          <span class="stat-label">Año de fundación</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="2176">0</span>
+          <span class="stat-label">km² de partido</span>
+        </div>
+      </div>
+    </div>
+    <a href="#sobre" class="scroll-down" aria-label="Scroll hacia abajo">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ===== SOBRE CHIVILCOY ===== -->
+  <section class="section sobre" id="sobre">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">La Ciudad</span>
+        <h2 class="section-title">Una historia de progreso</h2>
+        <p class="section-desc">Fundada en 1854, Chivilcoy es una ciudad que creció junto a la educación y la producción agrícola, convirtiéndose en un polo de desarrollo en la provincia de Buenos Aires.</p>
+      </div>
+      <div class="sobre-grid">
+        <div class="sobre-card fade-in">
+          <div class="sobre-icon">🌾</div>
+          <h3>Capital Agrícola</h3>
+          <p>Chivilcoy se destaca como uno de los centros productivos más importantes del interior bonaerense, con una rica tradición agrícola-ganadera que motoriza su economía.</p>
+        </div>
+        <div class="sobre-card fade-in">
+          <div class="sobre-icon">🎓</div>
+          <h3>Ciudad Universitaria</h3>
+          <p>Con el Centro Universitario de Chivilcoy (CUCH) y múltiples instituciones educativas de nivel superior, la ciudad es referente regional en formación académica.</p>
+        </div>
+        <div class="sobre-card fade-in">
+          <div class="sobre-icon">🎭</div>
+          <h3>Cultura Viva</h3>
+          <p>Teatro municipal, museos, centros culturales y una agenda permanente de eventos hacen de Chivilcoy una ciudad culturalmente activa durante todo el año.</p>
+        </div>
+        <div class="sobre-card fade-in">
+          <div class="sobre-icon">🌳</div>
+          <h3>Ciudad Verde</h3>
+          <p>El Lago Municipal, sus parques y espacios verdes ofrecen a los vecinos lugares de esparcimiento y contacto con la naturaleza en pleno centro urbano.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DESTACADOS / TURISMO ===== -->
+  <section class="section highlights bg-light" id="highlights">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Turismo y Cultura</span>
+        <h2 class="section-title">Lugares para conocer</h2>
+        <p class="section-desc">Chivilcoy tiene mucho para ofrecer a quienes la visitan y a quienes la habitan día a día.</p>
+      </div>
+      <div class="highlights-grid">
+
+        <div class="highlight-card fade-in">
+          <div class="highlight-img" style="background: linear-gradient(135deg, #1a5f9e 0%, #0d3d6b 100%);">
+            <i class="fa-solid fa-water"></i>
+          </div>
+          <div class="highlight-body">
+            <h3>Lago Municipal</h3>
+            <p>El pulmón verde de la ciudad. Ideal para paseos, deportes acuáticos y disfrutar del aire libre en familia.</p>
+            <span class="highlight-tag">Naturaleza</span>
+          </div>
+        </div>
+
+        <div class="highlight-card fade-in">
+          <div class="highlight-img" style="background: linear-gradient(135deg, #c0392b 0%, #922b21 100%);">
+            <i class="fa-solid fa-masks-theater"></i>
+          </div>
+          <div class="highlight-body">
+            <h3>Teatro Municipal</h3>
+            <p>Una joya arquitectónica en el centro histórico. Temporadas de teatro, música en vivo y espectáculos para toda la familia.</p>
+            <span class="highlight-tag">Cultura</span>
+          </div>
+        </div>
+
+        <div class="highlight-card fade-in">
+          <div class="highlight-img" style="background: linear-gradient(135deg, #27ae60 0%, #1a7a42 100%);">
+            <i class="fa-solid fa-chess-rook"></i>
+          </div>
+          <div class="highlight-body">
+            <h3>Plaza San Martín</h3>
+            <p>El corazón histórico de Chivilcoy. La plaza principal convoca a vecinos y visitantes durante todo el año.</p>
+            <span class="highlight-tag">Historia</span>
+          </div>
+        </div>
+
+        <div class="highlight-card fade-in">
+          <div class="highlight-img" style="background: linear-gradient(135deg, #8e44ad 0%, #6c3483 100%);">
+            <i class="fa-solid fa-landmark"></i>
+          </div>
+          <div class="highlight-body">
+            <h3>Museos y Patrimonio</h3>
+            <p>Museos históricos y artísticos que preservan la memoria y la identidad chivilcoyana para las generaciones futuras.</p>
+            <span class="highlight-tag">Patrimonio</span>
+          </div>
+        </div>
+
+        <div class="highlight-card fade-in">
+          <div class="highlight-img" style="background: linear-gradient(135deg, #e67e22 0%, #b7770d 100%);">
+            <i class="fa-solid fa-store"></i>
+          </div>
+          <div class="highlight-body">
+            <h3>Comercio Local</h3>
+            <p>Un centro comercial vibrante con comercios locales, gastronomía variada y la calidez del trato personal.</p>
+            <span class="highlight-tag">Economía</span>
+          </div>
+        </div>
+
+        <div class="highlight-card fade-in">
+          <div class="highlight-img" style="background: linear-gradient(135deg, #16a085 0%, #0e6655 100%);">
+            <i class="fa-solid fa-radio"></i>
+          </div>
+          <div class="highlight-body">
+            <h3>Radio Municipal FM 95.5</h3>
+            <p>La voz de Chivilcoy en el aire. Información, cultura y entretenimiento local las 24 horas del día.</p>
+            <span class="highlight-tag">Medios</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICIOS ===== -->
+  <section class="section servicios" id="servicios">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Municipalidad</span>
+        <h2 class="section-title">Trámites y Servicios</h2>
+        <p class="section-desc">Accedé a los servicios municipales de forma rápida y sencilla.</p>
+      </div>
+      <div class="servicios-grid">
+
+        <a href="https://public.chivilcoy.gob.ar/rentas" target="_blank" class="servicio-card fade-in">
+          <div class="servicio-icon" style="background:#e8f4ff; color:#1a5f9e;">
+            <i class="fa-solid fa-file-invoice-dollar"></i>
+          </div>
+          <div class="servicio-info">
+            <h4>Rentas</h4>
+            <p>Pagá tus tasas online</p>
+          </div>
+          <i class="fa-solid fa-arrow-right servicio-arrow"></i>
+        </a>
+
+        <a href="https://public.chivilcoy.gob.ar/reclamos/" target="_blank" class="servicio-card fade-in">
+          <div class="servicio-icon" style="background:#fff3e0; color:#e67e22;">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+          </div>
+          <div class="servicio-info">
+            <h4>Reclamos</h4>
+            <p>Ingresá tu reclamo</p>
+          </div>
+          <i class="fa-solid fa-arrow-right servicio-arrow"></i>
+        </a>
+
+        <a href="https://public.chivilcoy.gob.ar/transito/" target="_blank" class="servicio-card fade-in">
+          <div class="servicio-icon" style="background:#e8fdf5; color:#27ae60;">
+            <i class="fa-solid fa-id-card"></i>
+          </div>
+          <div class="servicio-info">
+            <h4>Licencia de conducir</h4>
+            <p>Reservá tu turno</p>
+          </div>
+          <i class="fa-solid fa-arrow-right servicio-arrow"></i>
+        </a>
+
+        <a href="http://chivilcoy.itconsultsa.com/" target="_blank" class="servicio-card fade-in">
+          <div class="servicio-icon" style="background:#fce8e8; color:#c0392b;">
+            <i class="fa-solid fa-stethoscope"></i>
+          </div>
+          <div class="servicio-info">
+            <h4>Telemedicina</h4>
+            <p>Atención gratuita 24hs</p>
+          </div>
+          <i class="fa-solid fa-arrow-right servicio-arrow"></i>
+        </a>
+
+        <a href="https://public.chivilcoy.gob.ar/sibe/?v=2026" target="_blank" class="servicio-card fade-in">
+          <div class="servicio-icon" style="background:#f3e8fd; color:#8e44ad;">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <div class="servicio-info">
+            <h4>Becas Estudiantiles</h4>
+            <p>Plan de becas educativas</p>
+          </div>
+          <i class="fa-solid fa-arrow-right servicio-arrow"></i>
+        </a>
+
+        <a href="https://public.chivilcoy.gob.ar/cap" target="_blank" class="servicio-card fade-in">
+          <div class="servicio-icon" style="background:#e8fdf5; color:#16a085;">
+            <i class="fa-solid fa-heart-pulse"></i>
+          </div>
+          <div class="servicio-info">
+            <h4>Aptitud Psicofísica</h4>
+            <p>Descargá tu certificado</p>
+          </div>
+          <i class="fa-solid fa-arrow-right servicio-arrow"></i>
+        </a>
+
+        <a href="https://public.chivilcoy.gob.ar/rum/" target="_blank" class="servicio-card fade-in">
+          <div class="servicio-icon" style="background:#fff8e1; color:#f39c12;">
+            <i class="fa-solid fa-paw"></i>
+          </div>
+          <div class="servicio-info">
+            <h4>Registro de Mascotas</h4>
+            <p>Registrá a tu mascota</p>
+          </div>
+          <i class="fa-solid fa-arrow-right servicio-arrow"></i>
+        </a>
+
+        <a href="https://chivilcoy.gov.ar/licitaciones-publicas/" target="_blank" class="servicio-card fade-in">
+          <div class="servicio-icon" style="background:#e3f2fd; color:#1565c0;">
+            <i class="fa-solid fa-gavel"></i>
+          </div>
+          <div class="servicio-info">
+            <h4>Licitaciones</h4>
+            <p>Licitaciones vigentes</p>
+          </div>
+          <i class="fa-solid fa-arrow-right servicio-arrow"></i>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NOTICIAS ===== -->
+  <section class="section noticias bg-light" id="noticias">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Actualidad</span>
+        <h2 class="section-title">Últimas noticias</h2>
+        <p class="section-desc">Enterate de las novedades de Chivilcoy y su municipio.</p>
+      </div>
+      <div class="noticias-grid">
+        <article class="noticia-card fade-in featured">
+          <div class="noticia-img">
+            <span class="noticia-badge">Destacado</span>
+            <div class="noticia-img-bg" style="background: linear-gradient(135deg, #1a5f9e, #0d3d6b);"></div>
+            <i class="fa-solid fa-city noticia-icon"></i>
+          </div>
+          <div class="noticia-body">
+            <span class="noticia-cat">Aniversario</span>
+            <h3>Indacochea celebró sus 115 años con un homenaje a su historia y sus vecinos</h3>
+            <p>La localidad homenajeó a su comunidad y repasó los avances significativos de la última década.</p>
+            <a href="https://chivilcoy.gov.ar/blog/" target="_blank" class="noticia-link">Leer más <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="noticia-card fade-in">
+          <div class="noticia-img">
+            <div class="noticia-img-bg" style="background: linear-gradient(135deg, #27ae60, #1a7a42);"></div>
+            <i class="fa-solid fa-leaf noticia-icon"></i>
+          </div>
+          <div class="noticia-body">
+            <span class="noticia-cat">Medioambiente</span>
+            <h3>Charlas de educación ambiental en escuelas de Chivilcoy</h3>
+            <p>Continúan los talleres de concientización ambiental en instituciones educativas locales.</p>
+            <a href="https://chivilcoy.gov.ar/blog/" target="_blank" class="noticia-link">Leer más <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="noticia-card fade-in">
+          <div class="noticia-img">
+            <div class="noticia-img-bg" style="background: linear-gradient(135deg, #c0392b, #922b21);"></div>
+            <i class="fa-solid fa-shield-halved noticia-icon"></i>
+          </div>
+          <div class="noticia-body">
+            <span class="noticia-cat">Seguridad</span>
+            <h3>Britos respaldó la descentralización de la seguridad</h3>
+            <p>El intendente pidió mayor participación de los municipios en las políticas de seguridad provincial.</p>
+            <a href="https://chivilcoy.gov.ar/blog/" target="_blank" class="noticia-link">Leer más <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+      <div class="section-footer fade-in">
+        <a href="https://chivilcoy.gov.ar/blog/" target="_blank" class="btn btn-primary">Ver todas las noticias</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EMERGENCIAS ===== -->
+  <section class="section emergencias" id="emergencias">
+    <div class="container">
+      <div class="section-header fade-in" style="color:white;">
+        <span class="section-tag" style="background:rgba(255,255,255,0.15); color:white;">Atención 24hs</span>
+        <h2 class="section-title" style="color:white;">Números de emergencia</h2>
+        <p class="section-desc" style="color:rgba(255,255,255,0.8);">Guardá estos números. En una emergencia, cada segundo cuenta.</p>
+      </div>
+      <div class="emergencias-grid">
+        <div class="emergencia-card fade-in">
+          <div class="emergencia-num">911</div>
+          <div class="emergencia-label">Emergencias</div>
+          <i class="fa-solid fa-phone-volume"></i>
+        </div>
+        <div class="emergencia-card fade-in">
+          <div class="emergencia-num">100</div>
+          <div class="emergencia-label">Bomberos</div>
+          <i class="fa-solid fa-fire-extinguisher"></i>
+        </div>
+        <div class="emergencia-card fade-in">
+          <div class="emergencia-num">107</div>
+          <div class="emergencia-label">Emergencias Médicas</div>
+          <i class="fa-solid fa-truck-medical"></i>
+        </div>
+        <div class="emergencia-card fade-in">
+          <div class="emergencia-num">141</div>
+          <div class="emergencia-label">Adicciones</div>
+          <i class="fa-solid fa-hand-holding-heart"></i>
+        </div>
+        <div class="emergencia-card fade-in">
+          <div class="emergencia-num">144</div>
+          <div class="emergencia-label">Violencia de Género</div>
+          <i class="fa-solid fa-venus"></i>
+        </div>
+        <div class="emergencia-card fade-in">
+          <div class="emergencia-num">0800</div>
+          <div class="emergencia-label">Municipalidad<br><small>0800-999-6864</small></div>
+          <i class="fa-solid fa-building-columns"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="contacto">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand">
+            <span class="brand-icon">🏛️</span>
+            <div class="brand-text">
+              <span class="brand-name" style="color:white;">Chivilcoy</span>
+              <span class="brand-sub" style="color:rgba(255,255,255,0.6);">Ciudad del Progreso</span>
+            </div>
+          </div>
+          <p class="footer-desc">Una ciudad comprometida con el bienestar de sus vecinos, el progreso sustentable y la calidad de vida de toda la comunidad.</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/Municipalidad.Chivilcoy" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://twitter.com/MuniChivilcoy" target="_blank" aria-label="Twitter/X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.instagram.com/munichivilcoy/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.youtube.com/c/MunicipalidaddeChivilcoy" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Municipalidad</h4>
+          <ul>
+            <li><a href="https://chivilcoy.gov.ar/chivilcoy/" target="_blank">Nuestro Chivilcoy</a></li>
+            <li><a href="https://chivilcoy.gov.ar/intendente-guillermo-britos/" target="_blank">Intendente</a></li>
+            <li><a href="https://chivilcoy.gov.ar/hcd/" target="_blank">Concejo Deliberante</a></li>
+            <li><a href="https://chivilcoy.gov.ar/transparencia/" target="_blank">Transparencia</a></li>
+            <li><a href="https://chivilcoy.gov.ar/licitaciones-publicas/" target="_blank">Licitaciones</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Servicios</h4>
+          <ul>
+            <li><a href="https://public.chivilcoy.gob.ar/rentas" target="_blank">Rentas</a></li>
+            <li><a href="https://public.chivilcoy.gob.ar/reclamos/" target="_blank">Reclamos</a></li>
+            <li><a href="https://public.chivilcoy.gob.ar/transito/" target="_blank">Licencia de conducir</a></li>
+            <li><a href="https://public.chivilcoy.gob.ar/sibe/?v=2026" target="_blank">Becas estudiantiles</a></li>
+            <li><a href="http://chivilcoy.itconsultsa.com/" target="_blank">Telemedicina</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul class="contact-list">
+            <li><i class="fa-solid fa-location-dot"></i> 25 de Mayo Nº 35, Chivilcoy</li>
+            <li><i class="fa-solid fa-phone"></i> 0800-999-6864</li>
+            <li><i class="fa-solid fa-phone"></i> (02346) 430142</li>
+            <li><i class="fa-solid fa-radio"></i> Radio FM 95.5</li>
+            <li><i class="fa-brands fa-firefox-browser"></i> <a href="https://chivilcoy.gov.ar" target="_blank">chivilcoy.gov.ar</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Municipalidad de Chivilcoy · Provincia de Buenos Aires · Argentina</p>
+        <p>Sitio desarrollado con fines educativos · Diplo I.A. Gestión · FCE-UBA</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
